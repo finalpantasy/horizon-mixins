@@ -1,12 +1,14 @@
-# horizon-mixins
+# Horizon Mixins
 
 A working stable-Rust CLI for deterministic, build-time source mixins for
-[Horizon](https://github.com/ludovic111/horizon). The MVP implements declarative
+[Horizon](https://playhorizon.dev/). The MVP implements declarative
 TOML mods, HEAD and interior cancellation, BEFORE_CALL, AFTER_CALL, AFTER_ASSIGN,
 MODIFY_EXPRESSION_VALUE, RETURN, MODIFY_ARG,
 MODIFY_ARGS, MODIFY_CONSTANT, MODIFY_VARIABLE, WRAP_OPERATION, OVERWRITE,
 lexical local capture, slices, accessor/invoker bridges, per-instance state, JSON planning and atomic
 Linux staging. Native mods run with your user privileges.
+
+**[Try the fixture](#build-and-try-the-fixture)** · [Mixin API](docs/mixin-api.md) · [Native code security](docs/security.md)
 
 ```text
 Pristine Cargo workspace + independent mod bundles
@@ -20,7 +22,9 @@ planning, diagnostics), `horizon-mixins-transform` (AST rewriting), and
 are pinned. Cargo metadata and builds use offline, locked dependency resolution.
 Run `cargo fetch --locked` once to populate the tool's dependencies.
 
-Build and run the complete two-mod fixture:
+## Build and try the fixture
+
+Build and run the complete two-mod fixture.
 
 ```sh
 cargo build --locked -p horizon-mixins-cli
